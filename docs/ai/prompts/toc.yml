@@ -1,0 +1,8 @@
+- name: Create pull request
+  href: create-pr.prompt.md
+- name: Create bug work item
+  href: create-bug.prompt.md
+- name: XDR deployments
+  href: xdr-deployments.prompt.md
+- name: Create PR develop to main
+  href: create-pr-develop-to-main.prompt.md

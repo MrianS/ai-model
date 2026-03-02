@@ -1,0 +1,10 @@
+- name: Getting Started with GitHub Copilot
+  href: copilot-setup.md
+- name: Transparency FAQ
+  href: transparency-faq.md
+- name: ADO MCP server
+  href: ado-mcp-server.md
+- name: Reusable Prompts
+  href: reusable-prompts.md
+- name: Prompts
+  href: prompts/toc.yml
